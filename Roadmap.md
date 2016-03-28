@@ -3,12 +3,16 @@ This page is intended to list all features that should be part of phpab/phpab.
 ## Tests
 - [ ] A/B Tests
 - [ ] Multi Variant Tests (**Note from Walter:** Once we have this implemented, simple A/B tests are implemented as well right?)
+- [ ] Runner/Engine can have as many tests, each one with n variants, each one with a different traffic splitting policy.
+- [ ] Each Runner/Engine can have just one tracking (Analytics) policy (** Note from Nano:** Cannot think of a case where you need two different tracking policies).
 
 ## Analytics
-- [ ] Google Experiments integration. (**Note from Walter:** This could either be a piece of JavaScript code that will be included into the page or we could add a pure PHP API (does that even exists?).
+- [ ] Google Experiments integration. (**Note from Walter:** This could either be a piece of JavaScript code that will be included into the page or we could add a pure PHP API (does that even exists?, **Note from Nano**: I never saw it and I wouldn't do it, since it wouldn't be asynscronous, and doing it asyncronous would be difficult to justify).
+- [ ] Google Analytics custom variables (I had some good experiences with it)
 - [ ] MySQL storage
 - [ ] PostgreSQL storage
 - [ ] MongoDB storage
+- [ ] Any 3rd party ab test platform besides Google?
 
 ## Segmentation
 
@@ -17,6 +21,7 @@ Segmentations to limit the Test to a specific customer group.
 - [ ] Segmentation per test
 - [ ] bypass segmentation (for dev/admin/ip-range ...)
 - [ ] Segmentation based on predefined profiles - A profile would be a predefined set of combinations from below.
+- [ ] Segment depending on the variant of another test (it sort of makes sense to me).
 
 ### Implementations
 - [ ] Propability segmentation
@@ -33,7 +38,7 @@ Storage is used to remember the current visistor.
 ## Configuration
 - [ ] Array
 - [ ] File (**Note from Walter:** JSON/XML/YAML?)
-- [ ] Chained (IMO we do not need that, we could add the tests directly to engine/runner) (**Note from Walter:** I agree, we would need a use case for this)
+- [ ] Chained (IMO we do not need that, we could add the tests directly to engine/runner) (**Note from Walter:** I agree, we would need a use case for this) (**Note from Nano**: Behind the scenes, configurators could use a Chainable class. I'm not saying to advertise it, but a valid use case could be unit testing, since it would allow you to make many combinations without defining huge arrays).
 
 ## Integrations
 
