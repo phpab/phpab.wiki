@@ -50,6 +50,10 @@ Storage is used to remember the current visistor.
 - [ ] Laravel Integration
 - [ ] Slim Integration
 
+## Architecture
+- [ ] Each core class, must implement core interfaces.
+- [ ] Every custom functionality can be injected as long as they extend core interfaces.
+
 ## Development
 - [ ] It will be fully unit tested
 - [ ] It will use Travis
