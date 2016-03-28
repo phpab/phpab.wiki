@@ -55,6 +55,7 @@ Storage is used to remember the current visistor.
 - [ ] Every custom functionality can be injected as long as they extend core interfaces.
 
 ## Development
+- [ ] It will be compatible with php 5.3 and above.
 - [ ] It will be fully unit tested
 - [ ] It will use Travis
 - [ ] It will use a code coverage service. https://www.codacy.com/? https://codecov.io/?
