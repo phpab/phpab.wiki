@@ -6,6 +6,9 @@ This page is intended to list all features that should be part of phpab/phpab.
 
 ## Analytics
 - [ ] Google Experiments integration. (**Note from Walter:** This could either be a piece of JavaScript code that will be included into the page or we could add a pure PHP API (does that even exists?).
+- [ ] MySQL storage
+- [ ] PostgreSQL storage
+- [ ] MongoDB storage
 
 ## Segmentation
 
