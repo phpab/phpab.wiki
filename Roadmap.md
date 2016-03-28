@@ -20,6 +20,11 @@ Segmentations to limit the Test to a specific customer group.
 - [ ] Country segmentation
 - [ ] Chained segmentation (5% of the Users from germany using Chrome)
 
+## Configuration
+- [ ] Array
+- [ ] File
+- [ ] Chained (IMO we do not need that, we could add the tests directly to engine/runner)
+
 ## Integrations
 
 - [ ] PSR7 Middleware ?
