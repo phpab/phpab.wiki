@@ -2,7 +2,7 @@ This page is intended to list all features that should be part of phpab/phpab.
 
 ## Tests
 - [ ] A/B Tests
-- [ ] Multi Variant Tests (**Note from Walter:** Once we have this implemented, simple A/B tests are implemented as well right? **YES** as a A/B-Test is a limited subtype of MV-Test)
+- [ ] Multi Variant Tests (**Note from Walter:** Once we have this implemented, simple A/B tests are implemented as well right? **YES** as a A/B-Test is a limited subtype of MV-Test(note from Patrick)
 - [ ] Runner/Engine can have as many tests, each one with n variants, each one with a different traffic splitting policy.
 - [ ] Each Runner/Engine can have just one tracking (Analytics) policy (**Note from Nano:** Cannot think of a case where you need two different tracking policies).
 
