@@ -24,7 +24,7 @@ Segmentations to limit the Test to a specific customer group.
 
 ## Configuration
 - [ ] Array
-- [ ] File
+- [ ] File (**Note from Walter:** JSON/XML/YAML?)
 - [ ] Chained (IMO we do not need that, we could add the tests directly to engine/runner) (**Note from Walter:** I agree, we would need a use case for this)
 
 ## Integrations
