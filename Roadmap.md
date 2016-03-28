@@ -4,7 +4,7 @@ This page is intended to list all features that should be part of phpab/phpab.
 - [ ] A/B Tests
 - [ ] Multi Variant Tests (**Note from Walter:** Once we have this implemented, simple A/B tests are implemented as well right?)
 - [ ] Runner/Engine can have as many tests, each one with n variants, each one with a different traffic splitting policy.
-- [ ] Each Runner/Engine can have just one tracking (Analytics) policy (** Note from Nano:** Cannot think of a case where you need two different tracking policies).
+- [ ] Each Runner/Engine can have just one tracking (Analytics) policy (**Note from Nano:** Cannot think of a case where you need two different tracking policies).
 
 ## Analytics
 - [ ] Google Experiments integration. (**Note from Walter:** This could either be a piece of JavaScript code that will be included into the page or we could add a pure PHP API (does that even exists?, **Note from Nano**: I never saw it and I wouldn't do it, since it wouldn't be asynscronous, and doing it asyncronous would be difficult to justify).
