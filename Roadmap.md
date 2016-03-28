@@ -41,9 +41,6 @@ Storage is used to remember the current visistor.
 - [ ] Chained (IMO we do not need that, we could add the tests directly to engine/runner) (**Note from Walter:** I agree, we would need a use case for this) (**Note from Nano**: Behind the scenes, configurators could use a Chainable class. I'm not saying to advertise it, but a valid use case could be unit testing, since it would allow you to make many combinations without defining huge arrays).
 
 ## Integrations
-
-- [ ] PSR7 Middleware ? (**Note from Walter:** Use case needed)
-- [ ] Various Bundles (**Note from Walter:** Do you mean a Symfony Bundle?)
 - [ ] Zend Framework 2 Integration (Module)
 - [ ] Symfony Integration (Bundle)
 - [ ] Wordpress Integration (in the form of a plugin)
