@@ -1,0 +1,1 @@
+This page defines the terminology being used within phpab.
