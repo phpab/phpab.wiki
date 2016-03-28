@@ -18,6 +18,12 @@ Segmentations to limit the Test to a specific customer group.
 - [ ] bypass segmentation (for dev/admin/ip-range ...)
 - [ ] Segmentation based on predefined profiles - A profile would be a predefined set of combinations from below.
 
+## Storage
+
+Storage is used to remember the current visistor.
+
+- [ ] Cookie storage
+
 ### Implementations
 - [ ] Propability segmentation
 - [ ] Browser segmentation
