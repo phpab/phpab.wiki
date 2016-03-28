@@ -7,6 +7,7 @@ Let's agree on some key words. Luckily, we're 3, so majority wins. Please correc
 * **Runner** (or Engine?) are the orchestrator class handling the **Test**s and their policies.
 * **Configuration** is the object the **Runner** uses to be able to orchestrate.
 * **Configurator** provides **Configuration** to orchestrator.
-* **Segmentation** filters the traffic each **Test** will provide a **Variant**.
+* **VariantChooser** assigns users a **Variant** depending on their own policy, but only if they passed the **ParticipationStategy**.
+* **ParticipationStategy** filters the traffic each **Test** will provide a **Variant**.
 * **Storage** is the user space memory where **Variant** for each Test is stored. Typical cases are Sessions and Cookies.
 * **Analytics** is the web space memory where **Variant** for each test and user is stored. Typical case is Google Experiment.
