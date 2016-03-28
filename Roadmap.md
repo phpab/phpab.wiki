@@ -21,7 +21,7 @@ Segmentations to limit the Test to a specific customer group.
 - [ ] Segmentation per test
 - [ ] bypass segmentation (for dev/admin/ip-range ...)
 - [ ] Segmentation based on predefined profiles - A profile would be a predefined set of combinations from below.
-- [ ] Segment depending on the variant of another test (it sort of makes sense to me). ** Note from Patrick ** nice idea
+- [ ] Segment depending on the variant of another test (it sort of makes sense to me). **Note from Patrick** nice idea
 
 ### Implementations
 - [ ] Propability segmentation
