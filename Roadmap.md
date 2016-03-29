@@ -9,12 +9,11 @@ This page is intended to list all features that should be part of phpab/phpab.
 ## Analytics
 - [ ] Google Experiments integration. (**Note from Walter:** This could either be a piece of JavaScript code that will be included into the page or we could add a pure PHP API (does that even exists?, **Note from Nano**: I never saw it and I wouldn't do it, since it wouldn't be asynscronous, and doing it asyncronous would be difficult to justify).
 - [ ] Google Analytics custom variables (I had some good experiences with it)
-- [ ] MySQL storage
-- [ ] PostgreSQL storage
+- [ ] PDO storage
 - [ ] MongoDB storage
 - [ ] Any 3rd party ab test platform besides Google?
 
-**Note from Nano**: Implementations that require DB connections should probably be "suggested" as packages, since they might be heavy on requirements and we should keep the main lib as thin as possible. In addition, should table/fields be passed as configuration or as built-in setup? Do you see them working with a DBAL you can inject or it will internally use a DBAL (Doctrine or PDO?).
+**Note from Nano**: Implementations that require DB connections should probably be "suggested" as packages, since they might be heavy on requirements and we should keep the main lib as thin as possible. In addition, should table/fields be passed as configuration or as built-in setup? Do you see them working with a DBAL you can inject or it will internally use a DBAL (Doctrine or PDO?). **Walter:** PDO storage will suffice since you can get the internal connection from Doctrine which is PDO as well. This would maybe be a candidate to be part of a separate package.
 
 
 ## Segmentation
