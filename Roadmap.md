@@ -59,5 +59,6 @@ Storage is used to remember the current visistor.
 - [ ] It will use Travis
 - [ ] It will use a code coverage service. https://www.codacy.com/? https://codecov.io/? **Note from Patrick** I like scruntinizer which has also coverage reports
 - [ ] Codeception or Behat testing? (I see, somehow, the need, since cross request consistency is a core feature)
+- [ ] PSR-1 compliant
 - [ ] PSR-2 compliant
 - [ ] PSR-4 autoload compliant
