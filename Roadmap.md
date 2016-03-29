@@ -55,6 +55,7 @@ Storage is used to remember the current visistor.
 
 ## Development
 - [ ] It will be compatible with php 5.3 and above. **Walter:** PHP 5.3 and 5.4 have reached their end of life. PHP 5.5 is still supported till july 2016. Is that something we still want to develop forOr do we develop with PHP 7 in mind? http://php.net/supported-versions.php
+**Nano:** I don't mind giving support for oldies if that doesn't forces us to use too old dependencies. Travis will take care of testing it in versions I'm not even going to virtualise :). I think phpunit 4.8 (5.4+) is enough for what we need to cover. If that's not the case, we can revise the support policy.
 - [ ] It will be fully unit tested
 - [ ] It will use Travis
 - [ ] It will use a code coverage service. https://www.codacy.com/? https://codecov.io/? **Note from Patrick** I like scruntinizer which has also coverage reports
