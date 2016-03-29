@@ -14,6 +14,9 @@ This page is intended to list all features that should be part of phpab/phpab.
 - [ ] MongoDB storage
 - [ ] Any 3rd party ab test platform besides Google?
 
+**Note from Nano**: Implementations that require DB connections should probably be "suggested" as packages, since they might be heavy on requirements and we should keep the main lib as thin as possible. In addition, should table/fields be passed as configuration or as built-in setup? Do you see them working with a DBAL you can inject or it will internally use a DBAL (Doctrine or PDO?).
+
+
 ## Segmentation
 
 Segmentations to limit the Test to a specific customer group.
