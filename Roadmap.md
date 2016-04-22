@@ -26,7 +26,7 @@ Segmentations to limit the Test to a specific customer group.
 - [ ] Segment depending on the variant of another test (it sort of makes sense to me). **Note from Patrick** nice idea
 
 ### Implementations
-- [ ] Propability segmentation
+- [x] Propability segmentation
 - [ ] Browser segmentation
 - [ ] Country segmentation
 - [ ] Operating system segmentation
